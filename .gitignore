@@ -1,0 +1,13 @@
+# Private
+bandit/passwords.txt
+.env
+*.key
+
+# Bulky / sensitive lab artifacts
+*.pcap
+*.pcapng
+*.evtx
+
+# Python
+venv/
+__pycache__/

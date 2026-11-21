@@ -1,0 +1,8 @@
+Notes for this level: 
+
+the symbol "-" can represent a file name as well. In order for the system to open the file name of -, do: 
+
+cat ./-
+
+
+Password for level 3: [REDACTED]

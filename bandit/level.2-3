@@ -1,0 +1,17 @@
+
+Password:[REDACTED] 
+
+
+Spaces are allowed in filenames across Windows, macOS, and Linux, though they require special handling in command-line terminals and web URLs.
+
+How to Handle Spaces in the Command Line
+
+Terminals use spaces to separate commands from arguments, so typing cat my file.txt causes an error because the shell looks for two separate files. 
+You can bypass this in three ways:
+- Wrap the name in quotes. Enclose the entire path or filename in double or single quotes (for example, cat "my file.txt" or cd "C:\Program Files"). 
+Use double quotes if the path contains shell variables you want expanded.
+
+
+my thoughts/notes: the easier way I am finding out is to just use ./ in front of a file i want to open, and hit tab to fill the rest. 
+- ./ searches in the current directory I am in 
+

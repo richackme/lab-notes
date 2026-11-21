@@ -1,0 +1,14 @@
+
+Password: [REDACTED]
+
+
+This room was about searching a directory for human readable text within a file. The best way i think to do this is to use: 
+
+
+file ./* | grep text
+
+file ./* inspects every item in the current directory and tells you what kind of data is inside
+(e.g., ASCII text, UTF-8 Unicode text, ELF 64-bit executable, or PNG image data).
+
+grep text hides all binary, image, and compressed files, leaving only human-readable files on your screen.
+

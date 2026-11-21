@@ -1,0 +1,11 @@
+Password: [REDACTED]
+
+It worked again. (from the last notes). ./tab fills out the file name and gives me the flag. 
+
+this challenge basically was in a directory in home, then nothing within it. i use the command ls -la which shows: 
+• -l (Long format). Displays detailed metadata for each item instead of just the name.
+• -a (All). Includes hidden files and directories whose names begin with a dot (.), 
+such as .bashrc or .gitignore, along with . (current directory) and .. (parent directory)
+
+
+the hidden file was shown then got the flag. ezpz
