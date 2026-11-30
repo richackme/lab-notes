@@ -1,0 +1,9 @@
+This one was easy. 
+
+Grep searches a file for patterns and prints the entire line, even when searching for one single word. 
+
+The tasks says the password is next to the word "millionth". So I did:
+
+grep "millionth" data.txt 
+
+and it showed the password. 

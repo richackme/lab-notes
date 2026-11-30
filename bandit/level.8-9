@@ -1,0 +1,11 @@
+This one wasnt that difficult as well. Though online said to include alot of other commands, but I found these
+commands to be enough: 
+
+sort filename | uniq -u 
+
+outputs only the lines from filename.txt that appear exactly once
+
+• sort filename.txt // Sorts all lines in the file alphabetically so that identical lines are grouped right next 
+to each other. (The uniq command only compares adjacent lines, so sorting first is required.)
+• | (Pipe) // Sends the sorted output directly into the next command as standard input.
+• uniq -u // Filters out any line that has consecutive duplicates, printing only the truly unique lines

@@ -1,0 +1,11 @@
+This challenge was a bit difficult. I ended up using: 
+
+Find . -type f ! -executable -size 1033c
+which pointed me to file2 in directory mh07. 
+
+• find . // Searches recursively starting from your current directory.
+• -type f // Restricts the search to regular files only, ignoring directories.
+• ! -executable // Excludes any files with executable permissions.
+• -size 1033c // Matches files that are exactly 1033 bytes (c specifies bytes in find).
+
+password now saved in notes on windows.

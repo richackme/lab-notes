@@ -1,0 +1,24 @@
+This one wasnt as difficult. 
+
+Still using the find command, but using / instead of (.). After just combine with searching for users and groups,
+along with the size of the file (33c).
+The difficult part was knowing how to get rid of all the "Permission Denied" error message. 
+
+To do this, append 2>/dev/null
+
+- this means the 2, which is the error message, is being sent to (>) /dev/null which was described as a blackhole.
+
+Offical below: 
+• 2 // The file descriptor for standard error (stderr), where programs send error messages and warnings 
+- (0 is standard input, and 1 is standard output).
+• > // The redirection operator, which routes a data stream somewhere other than your terminal screen.
+• /dev/null // A special null device file that immediately discards anything sent to it without saving or displaying it.
+
+Remember: 
+- c represents bytes.  
+- find / searches the entire system as root.
+- find . searches the current working directory. 
+- 2>/dev/null discards the error message
+
+Command line used: 
+find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null 
