@@ -1,0 +1,29 @@
+In this lab, we discuss ROT13. See definition below: 
+
+ROT13 ("rotate by 13") is a simple letter substitution cipher that shifts each letter in the 26-letter Latin alphabet 
+by 13 places. It is a special case of the Caesar cipher.
+
+How It Works
+
+• Mapping: A–M swaps with N–Z (A becomes N, N becomes A, M becomes Z, and Z becomes M).
+• Self-inverse: Applying ROT13 twice returns the original text (a shift of 26). 
+The same function encodes and decodes messages.
+• Non-letters: Numbers, spaces, and punctuation typically remain unchanged
+
+this also revolves around the data.txt file. I used the strings command and searched the file, then pipped it 
+with the tr command. Full command: 
+
+strings data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' 
+
+
+• tr: The Linux "translate" command, which swaps characters from a first set (SET1) with matching 
+positions in a second set (SET2).
+• 'A-Za-z' (SET1): Defines all 26 uppercase letters followed by all 26 lowercase letters.
+• 'N-ZA-Mn-za-m' (SET2): Shifts the alphabet halfway so A maps to N, B maps to O, wrapping around so N maps back to A 
+(and the same for lowercase).
+• Self-Reversing: Because the English alphabet has 26 letters, running the exact same command twice restores 
+the original text. Numbers, spaces, and punctuation remain untouched.
+
+
+
+Using the command reveled the password. 

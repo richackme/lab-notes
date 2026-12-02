@@ -1,0 +1,14 @@
+In this level, i used the strings command, combined the file name. If you enter that and scroll,
+you can make out the flag. For example: 
+
+strings data.text 
+
+
+After, i pipped grep "=" because the word preceeded this symbol (according to the instructions).
+
+full command: 
+
+strings data.txt | grep "="
+
+
+the password was printed after that. 

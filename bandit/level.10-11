@@ -1,0 +1,7 @@
+This one wasnt hard. Searched the file for base64 using the strings command. used the -d flag. 
+
+strings data.txt | base64 // this shows encoded text within the file 
+
+strings data.txt | base64 -d // this does the same thing, but decodes it. Using this command showed the password
+
+
