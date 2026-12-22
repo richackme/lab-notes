@@ -11,3 +11,4 @@ bandit/passwords.txt
 # Python
 venv/
 __pycache__/
+.venv/
